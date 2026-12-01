@@ -46,7 +46,7 @@ def circuit(part, lesson=None):
 def stage(part):
     _, year, label, asset, start, end = PARTS[part]
     systems = {
-        1: [("VOICE", "1,2,3"), ("MEMORY", "4,5,6"), ("TOOLS", "7,8")],
+        1: [("MODEL CALLS", "1,2,3"), ("MEMORY", "4,5,6"), ("TOOLS", "7,8")],
         2: [("STATE", "9,10,11"), ("ROUTES", "12,13,14"), ("APPROVAL", "15,16")],
         3: [("RETRIEVE", "17,18"), ("FOLLOW-UP", "19"), ("SEARCH", "20,21")],
     }
@@ -195,8 +195,8 @@ def apply_design(page, part=None, lesson=None):
         if story:
             article.insert_before(fragment(story))
             start = hero.select_one("a.button")
-            start["href"] = "#story-opening"
-            start.string = "Enter the story ↓"
+            start["href"] = "#lesson"
+            start.string = "Read the lesson ↓"
         article.insert_after(fragment(completion(lesson)))
         page.body.append(fragment(section_index(article)))
         standardize_page(page)

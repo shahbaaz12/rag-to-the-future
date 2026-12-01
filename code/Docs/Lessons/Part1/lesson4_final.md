@@ -1,10 +1,6 @@
 # Lesson 4 — Read the Response, Shape the Prompt
 
-> **Review draft**
->
-> This lesson moves past printing model text. We inspect the whole response, understand why tokens matter, and make prompts reusable without turning them into a fragile collection of f-strings.
-
-## A note from me
+## A note from the professor
 
 We made a model call. It answered. Nice. But an application needs more than `print(response.text)`.
 

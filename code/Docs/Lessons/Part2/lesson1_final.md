@@ -1,6 +1,6 @@
 # Part II · Lesson 1 — Connect the dots: your first graph
 
-## A note from me
+## A note from the professor
 
 We have worked with models, messages, tools, and agents. Now let’s connect those pieces in a way we can control and understand.
 

@@ -1,10 +1,6 @@
 # Lesson 5 — More Than One Answer
 
-> **Review draft**
->
-> A model can return text in several useful ways, return structured data instead of prose, and take part in a conversation. This lesson explains those features and gives each one a clear purpose.
-
-## A note from me
+## A note from the professor
 
 Up to now, our model call has looked very simple: send one input, receive one answer, print it. That is useful, but it is only the beginning.
 

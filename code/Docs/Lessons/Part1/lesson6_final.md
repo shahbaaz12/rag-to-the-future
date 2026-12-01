@@ -1,10 +1,6 @@
 # Lesson 6 — Memory: What the Model Knows Between Turns
 
-> **Review draft**
->
-> This lesson makes conversation memory explicit. We first carry messages ourselves, then compress old history, and finally let a checkpointer restore the right conversation for each user.
-
-## A note from me
+## A note from the professor
 
 A chat model can look as if it remembers you. It does not. Each model call only knows the messages and context that reach it in that call.
 

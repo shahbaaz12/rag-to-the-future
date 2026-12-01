@@ -3,19 +3,19 @@ const githubUrl = "https://github.com/shahbaaz12/rag-to-the-future";
 const parts = {
   one: {
     label: "PART I · 1985 · OUT OF TIME",
-    caption: "Come into my workshop. I'll help you give the console a voice, carry a conversation, and connect its first tools.",
+    caption: "Send your first message to a chat model, carry earlier messages into a conversation, and connect the model to a Python function.",
     link: "part-one.html",
     linkText: "Enter the 1985 workshop →",
   },
   two: {
     label: "PART II · 2015 · THE FUTURE WORKSHOP",
-    caption: "Join me in the future workshop. We'll connect operations, trace their state, and pause for a person to choose.",
+    caption: "Connect Python functions in a graph. Choose which step runs next and where the app should pause for approval.",
     link: "part-two.html",
     linkText: "Enter the 2015 workshop →",
   },
   three: {
     label: "PART III · 1885 · THE LAST DEPARTURE",
-    caption: "Meet me at the frontier workshop. We'll find the relevant pages, resolve follow-ups, and inspect the information behind an answer.",
+    caption: "Search a PDF for a passage, then give the model that passage and a question to answer.",
     link: "part-three.html",
     linkText: "Enter the 1885 workshop →",
   },

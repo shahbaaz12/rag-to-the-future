@@ -1,6 +1,6 @@
 # Part III · Lesson 1 — Give the model something to read
 
-## A note from me
+## A note from the professor
 
 We have given the model questions, messages, tools, and a workflow. But suppose we ask about something written in our own notes. How would the model know what those notes say?
 

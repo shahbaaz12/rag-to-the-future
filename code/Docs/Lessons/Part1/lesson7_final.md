@@ -1,10 +1,6 @@
 # Lesson 7 — Give the Model Tools, Keep the Control
 
-> **Review draft**
->
-> This lesson introduces tool calling and the execution loop around it. The key idea is that the model may request a tool, but the application decides whether and how that tool runs.
-
-## A note from me
+## A note from the professor
 
 A model can write a very convincing answer about the current weather, your order status, or a course module. That does not mean it has actually checked any of them.
 
