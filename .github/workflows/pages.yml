@@ -1,0 +1,48 @@
+name: Publish course to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Check course links
+        run: python3 scripts/validate_site.py
+      - name: Assemble the public course
+        run: |
+          mkdir -p _site/assets
+          cp site/*.{html,css,js,json} _site/
+          cp site/assets/*.{html,svg,png} _site/assets/
+          cp --parents code/hi.py code/doc/Classic_Fables_Collection.pdf \
+            code/Part\ */*.ipynb code/Docs/Lessons/Part*/lesson*_final.md _site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy course
+        id: publish
+        uses: actions/deploy-pages@v4
