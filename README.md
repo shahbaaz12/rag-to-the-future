@@ -36,15 +36,10 @@ python scripts/serve_site.py
 
 Open [the local course](http://127.0.0.1:8765/). The preview server serves both the pages and their notebook and document links. To choose another port, add `--port 8000`.
 
-## Edit a lesson
+## Find your way around
 
-The [lesson drafts](code/Docs/Lessons/) and corresponding [notebooks](code/) are the sources for the published lessons. The generated pages, styles, and interactive demos live in [site](site/). After editing a draft or notebook, run these commands from `code/`:
+- [site/](site/) contains the lesson pages, styles, and interactive demos.
+- [code/](code/) contains the notebooks for each part, Python dependencies, and sample data in [code/doc/](code/doc/).
+- [scripts/](scripts/) contains the local preview server and website link checker.
 
-```sh
-uv run python ../scripts/render_lesson_snippets.py
-uv run python ../scripts/temporal_design.py
-uv run python ../scripts/validate_lessons.py
-uv run python ../scripts/validate_site.py
-```
-
-Commit the regenerated pages alongside their sources. Pushing to `main` publishes the course through the [GitHub Pages workflow](.github/workflows/pages.yml).
+After editing a page, run `python scripts/validate_site.py` from the repository root to check its links. Pushing to `main` publishes the course through the [GitHub Pages workflow](.github/workflows/pages.yml).

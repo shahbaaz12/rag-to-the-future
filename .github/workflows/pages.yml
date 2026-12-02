@@ -27,8 +27,8 @@ jobs:
           mkdir -p _site/assets
           cp site/*.{html,css,js,json} _site/
           cp site/assets/*.{html,svg,png} _site/assets/
-          cp --parents code/hi.py code/doc/Classic_Fables_Collection.pdf \
-            code/Part\ */*.ipynb code/Docs/Lessons/Part*/lesson*_final.md _site/
+          cp --parents code/hi.py code/Part\ */*.ipynb _site/
+          cp -R code/doc _site/code/doc
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

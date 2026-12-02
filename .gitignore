@@ -5,3 +5,14 @@ AGENTS.md
 /rule.md
 /code/Docs/Lessons/CODE_SNIPPET_RULES.md
 /code/Docs/Lessons/DRAFT_STYLE.md
+/finallesson1.md
+/material.md
+/references/
+/design/
+/code/Docs/
+/code/.vscode/
+/code/main.py
+/scripts/*
+!/scripts/serve_site.py
+!/scripts/site_paths.py
+!/scripts/validate_site.py

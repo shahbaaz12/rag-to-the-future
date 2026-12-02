@@ -21,7 +21,7 @@
 <h2 class="snippet-section" data-index-heading="" id="lesson-section-03">What is an agent?</h2>
 <p><strong>An agent</strong> is a small system made from three main parts:</p>
 <h3>Identify the agent's parts</h3>
-<figure class="code-explorer snippet-card" data-source="code/Docs/Lessons/Part1/lesson8_final.md#supplement">
+<figure class="code-explorer snippet-card" data-source="lesson-8.html#lesson-example-1" id="lesson-example-1">
 <div class="code-explorer__panel"><div class="code-explorer__toolbar">
 <p class="code-explorer__title">Snippet 01</p>
 <div class="code-explorer__toolbar-actions"><span class="code-explorer__language">Text</span><button aria-label="Copy snippet 1" class="code-explorer__copy" data-copy-code="" title="Copy snippet" type="button">⧉</button></div></div>
@@ -31,7 +31,7 @@
 <figcaption class="snippet-explanation"><p class="snippet-label">What happens here</p>
 <p class="snippet-prose">The model reasons about the request, instructions guide its behavior, and allowed tools provide actions or information.</p>
 <p class="snippet-result"><strong>Result</strong> The framework can coordinate these parts as an agent.</p>
-<a class="snippet-source" href="code/Docs/Lessons/Part1/lesson8_final.md">lesson8_final.md · supplement</a>
+<a class="snippet-source" href="#lesson-example-1">Supplementary example in this lesson</a>
 </figcaption></figure>
 <p><strong>The model</strong> reads the user request and decides whether a tool can help.</p>
 <p><strong>The agent framework</strong> runs the approved tool, adds its result to the conversation, and asks the model to produce the final answer.</p>
@@ -302,7 +302,7 @@ for agent_message in multi_tool_result["messages"]:
 <h2 class="snippet-section" data-index-heading="" id="lesson-section-07">Agent versus tool loop</h2>
 <p>The underlying idea has not changed:</p>
 <h3>Follow the tool loop</h3>
-<figure class="code-explorer snippet-card" data-source="code/Docs/Lessons/Part1/lesson8_final.md#supplement">
+<figure class="code-explorer snippet-card" data-source="lesson-8.html#lesson-example-2" id="lesson-example-2">
 <div class="code-explorer__panel"><div class="code-explorer__toolbar">
 <p class="code-explorer__title">Snippet 13</p>
 <div class="code-explorer__toolbar-actions"><span class="code-explorer__language">Text</span><button aria-label="Copy snippet 13" class="code-explorer__copy" data-copy-code="" title="Copy snippet" type="button">⧉</button></div></div>
@@ -314,7 +314,7 @@ for agent_message in multi_tool_result["messages"]:
 <figcaption class="snippet-explanation"><p class="snippet-label">What happens here</p>
 <p class="snippet-prose">The model requests a tool. The application executes an allowed call and returns its result. The model then uses that result to write an answer.</p>
 <p class="snippet-result"><strong>Result</strong> Tool execution happens in the application or framework.</p>
-<a class="snippet-source" href="code/Docs/Lessons/Part1/lesson8_final.md">lesson8_final.md · supplement</a>
+<a class="snippet-source" href="#lesson-example-2">Supplementary example in this lesson</a>
 </figcaption></figure>
 <p>In Lesson 7, we wrote each step ourselves.</p>
 <p><strong>create_agent</strong> lets LangChain manage the standard loop. We still own the parts that matter most: the tool definitions, data access, permissions, error handling, and what the user is allowed to ask the system to do.</p>

@@ -1,9 +1,10 @@
-# Lesson data
+# Sample documents
 
-These are copies of the learning datasets supplied in `C:/a/pproj/AI/zPracticeAndDel/rag/doc`. Original files remain unchanged.
+The notebooks use these supplied learning datasets.
 
-- `smallStories/*.txt`: ten fables used by conversational RAG.
-- `products/*.txt`: ten Nexa product guides used by hybrid retrieval.
-- `products2/Hierarchical_Product_Catalog.json`: twenty sample products, twenty-six variants, and ten subcategory groups.
+- `Classic_Fables_Collection.pdf` contains ten fables and a title page. Lesson 18 splits the pages into chunks and keeps each chunk’s page number in its metadata.
+- `smallStories/` contains the text versions of the ten fables used for conversational retrieval.
+- `products/` contains ten Nexa product guides used for vector and keyword search.
+- `products2/Hierarchical_Product_Catalog.json` contains twenty products, twenty-six variants, and ten subcategory groups for detail and summary retrieval.
 
-Only text companions and the catalog JSON are required by these lessons. The reference directory's PDFs and generated vector databases are not dependencies of this version. Product names, specifications, prices, and troubleshooting instructions belong to the supplied demonstration dataset.
+The product information belongs to the demonstration dataset. The notebooks create their local Chroma indexes from these files.
