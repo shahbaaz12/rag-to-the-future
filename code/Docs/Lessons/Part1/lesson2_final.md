@@ -1,6 +1,10 @@
 # Lesson 2 — Set Up, Then Make the Call
 
-## A note from the professor
+> **Review draft**
+>
+> This lesson gets the learner’s local project ready and makes the first real calls to hosted LLMs. The goal is a working environment, not a perfect production setup.
+
+## A note before we start
 
 We will build the exact code that is present in the GitHub repository. Before we get into prompts, models, or frameworks, we need a small project that can run Python, keep secrets out of source code, and install the libraries we need.
 

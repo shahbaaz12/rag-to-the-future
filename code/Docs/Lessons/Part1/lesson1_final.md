@@ -1,8 +1,12 @@
 # Lesson 1 — The First Signal
 
-## A note from the professor
+> **Review draft**
+>
+> This lesson is the entry point to the course. It should leave a learner feeling oriented and ready to write their first small AI program. It does not require prior AI, maths, or machine-learning knowledge.
 
-Welcome to the workshop. You can start here with no background in AI or machine learning.
+## A note from me
+
+Hi, and thanks for stopping by.
 
 If you already work in AI or ML, I would value your feedback. For everyone else: things are changing fast. When was the last time you wrote a piece of code completely by hand? Every day brings news of another “revolutionary” model, another AI breakthrough, and another prediction that AI will make our jobs obsolete.
 

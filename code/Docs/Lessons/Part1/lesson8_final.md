@@ -1,6 +1,10 @@
 # Lesson 8 — Agents: Models That Can Choose Tools
 
-## A note from the professor
+> **Review draft**
+>
+> This lesson turns the tool loop from Lesson 7 into an agent. An agent combines a model, instructions, and an approved tool set so it can decide which tool might help answer a request.
+
+## A note from me
 
 In Lesson 7, we wrote the tool-execution loop ourselves. The model asked for a function, our code ran it, and then we sent the result back for a final answer.
 

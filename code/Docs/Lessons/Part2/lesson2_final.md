@@ -1,6 +1,6 @@
 # Part II · Lesson 2 — Four ways to connect a graph
 
-## A note from the professor
+## A note from me
 
 You already know how to put two nodes in a graph. Now let's make the connections do a little more: follow an order, run independent work together, choose a path, and try again.
 

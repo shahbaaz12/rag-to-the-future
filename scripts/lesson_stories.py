@@ -10,7 +10,7 @@ STORIES = json.loads((SITE / "lesson-stories.json").read_text(encoding="utf-8"))
 def remove_legacy_story(article):
     """Migrate Lesson 1's old scene; retain its technical explanation verbatim."""
     heading = next((node for node in article.select("h2")
-                    if node.get_text().startswith("Optional story â€”")), None)
+                    if node.get_text().startswith("Optional story —")), None)
     if heading is None:
         return
     for sibling in list(heading.next_siblings):
@@ -27,6 +27,14 @@ def opening(lesson):
     story = STORIES.get(str(lesson))
     if story is None:
         return None
-    return f'''<details class="lesson-story" id="story-opening" open data-temporal-component>
-      <summary><span>Optional workshop story</span><strong id="story-title">{escape(story["title"])}</strong></summary>
-      <p>{escape(story["scene"])}</p></details>'''
+    paragraphs = ''.join(f'<p>{escape(text)}</p>' for text in story["paragraphs"])
+    title = escape(story["title"])
+    return f'''<section class="lesson-story" id="story-opening" aria-labelledby="story-title" data-temporal-component>
+      <figure class="lesson-story__setting"><img src="assets/workshop-{story['asset']}.svg" width="960" height="520" alt=""/>
+      <figcaption>{escape(story['image_caption'])}</figcaption><p>Original course adventure inspired by the films.</p></figure>
+      <div class="lesson-story__copy"><p class="temporal-label">{story['year']} / {escape(story['location'])}</p>
+      <h2 id="story-title">{title}</h2>
+      <details class="lesson-story__scene" open><summary>Professor’s field note · Optional story</summary>
+      <p class="lesson-story__recap"><strong>Previously:</strong> {escape(story['recap'])}</p>{paragraphs}
+      <p class="lesson-story__obstacle"><strong>Current obstacle:</strong> {escape(story['obstacle'])}</p></details>
+      </div></section>'''

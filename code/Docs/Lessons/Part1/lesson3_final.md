@@ -1,6 +1,10 @@
 # Lesson 3 — One Interface, Many Models
 
-## A note from the professor
+> **Review draft**
+>
+> This lesson introduces LangChain as a practical convenience layer. The learner will connect to different chat models with the same broad pattern, then learn how temperature and output limits affect a response.
+
+## A note from me
 
 In the previous lesson, we made direct calls to providers. That is useful because it shows what is actually happening. But applications rarely stay with one provider, one model, or one calling style forever.
 
