@@ -30,7 +30,7 @@
 :root[data-theme="dark"] .glossary-close{background:#2b4054;color:#e0eaf4}
 
 :root[data-theme="light"]{color-scheme:light;--ink:#f5f8fc;--paper:#183047;--cream:#183047;--muted:#52677a;--blue:#006b8c;--blue-deep:#006aaa;--electric:#006b8c;--gold:#925500;--yellow:#925500;--orange:#a04c00;--red:#b13225;--panel:#fff;--panel2:#eaf1f7;--panel-2:#eaf1f7;--line:rgba(36,65,91,.2)}
-:root[data-theme="light"] body{color:var(--paper);background:radial-gradient(circle at 80% 4%,#e0effc,transparent 28rem),linear-gradient(125deg,#fffdf8,#f2f7fc 65%,#f8fafc)}
+:root[data-theme="light"] body{color:var(--paper);background:linear-gradient(125deg,#fffdf8,#f2f7fc 65%,#f8fafc)}
 :root[data-theme="light"] body::before,:root[data-theme="light"] .site-noise{opacity:.025}
 :root[data-theme="light"] .topbar,:root[data-theme="light"] footer{background:rgba(255,255,255,.92);box-shadow:none}
 :root[data-theme="light"] .topbar nav,:root[data-theme="light"] .topbar nav a,:root[data-theme="light"] footer a,:root[data-theme="light"] footer p{color:#284963}

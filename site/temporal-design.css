@@ -9,8 +9,8 @@
 }
 body[data-era="two"] { --temporal-accent: #f4c471; }
 body[data-era="three"] { --temporal-accent: #efad79; }
-body.temporal-map[data-era="two"] { background: radial-gradient(ellipse at 85% 8%, #5d442630, transparent 36rem), linear-gradient(120deg, #040a13, #102234 70%, #060e19); }
-body.temporal-map[data-era="three"] { background: radial-gradient(ellipse at 80% 10%, #996a3730, transparent 34rem), linear-gradient(120deg, #110f0e, #151d22 70%, #0b0d11); }
+body.temporal-map[data-era="two"] { background:  linear-gradient(120deg, #040a13, #102234 70%, #060e19); }
+body.temporal-map[data-era="three"] { background:  linear-gradient(120deg, #110f0e, #151d22 70%, #0b0d11); }
 :root[data-theme="light"] {
   --temporal-accent: #006b8c;
   --temporal-text: #183c54;
@@ -20,8 +20,8 @@ body.temporal-map[data-era="three"] { background: radial-gradient(ellipse at 80%
 }
 :root[data-theme="light"] body[data-era="two"] { --temporal-accent: #83530a; }
 :root[data-theme="light"] body[data-era="three"] { --temporal-accent: #954328; }
-:root[data-theme="light"] body.temporal-map[data-era="two"] { background: radial-gradient(ellipse at 85% 8%, #ffedcf, transparent 36rem), linear-gradient(120deg, #fffdf8, #eff6fb); }
-:root[data-theme="light"] body.temporal-map[data-era="three"] { background: radial-gradient(ellipse at 80% 10%, #f8e7cf, transparent 34rem), linear-gradient(120deg, #fffdf7, #f2eee6); }
+:root[data-theme="light"] body.temporal-map[data-era="two"] { background:  linear-gradient(120deg, #fffdf8, #eff6fb); }
+:root[data-theme="light"] body.temporal-map[data-era="three"] { background:  linear-gradient(120deg, #fffdf7, #f2eee6); }
 .temporal-label { margin: 0; color: var(--temporal-accent); font: .7rem/1.5 var(--temporal-mono); letter-spacing: .12em; }
 .era-route {
   position: relative;
