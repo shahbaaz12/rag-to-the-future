@@ -6,7 +6,7 @@ Scope: original SVG setting illustrations; era instruments; journey route naviga
 
 Out: new story scenes, lesson prose/code changes, timeline date changes, audio, deployment, and unpublished lessons.
 
-Constraints: follow `rule.md` and `references/design-language.md`; preserve exact teaching snippets and comments; retain light/dark themes, existing completion records, direct lesson access, keyboard navigation, and reduced motion. Keep 20 published lessons distinct from 4 planned lessons.
+Constraints: follow `references/design-language.md`; preserve exact teaching snippets and comments; retain light/dark themes, existing completion records, direct lesson access, keyboard navigation, and reduced motion. Keep 20 published lessons distinct from 4 planned lessons.
 
 ## Follow-up ticket: Remove numbered lesson routes
 

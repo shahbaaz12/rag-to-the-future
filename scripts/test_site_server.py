@@ -63,7 +63,7 @@ class SiteServerTests(unittest.TestCase):
 
     def test_missing_private_and_traversal_paths_are_not_served(self):
         for path in ("/missing.html", "/.git/config", "/code/.env", "/code/.venv/",
-                     "/%2e%2e/AGENTS.md", "/site/%2e%2e/code/.env", "/%00", "/code/"):
+                     "/%2e%2e/README.md", "/site/%2e%2e/code/.env", "/%00", "/code/"):
             with self.subTest(url=path):
                 self.assertEqual(self.request(path)[0], 404)
 

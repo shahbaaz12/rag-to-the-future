@@ -1,39 +1,50 @@
 # RAG to the Future
 
-## Folders
+A hands-on Python course in building applications with language models. Across 21 lessons, you’ll send a first chat message, connect tools and decisions in a graph, and build a search that can point to the page behind an answer.
 
-- `site/`: the website's HTML, CSS, JavaScript, course metadata, and `assets/`.
-- `code/`: runnable notebooks, sample documents, Python dependencies, and lesson drafts in `Docs/Lessons/`.
-- `scripts/`: page generators, the local server, and validation tools.
-- `references/`: design guidance and implementation notes.
+**[Start with Lesson 1](https://shahbaaz12.github.io/rag-to-the-future/lesson-1.html)** · [Browse the course](https://shahbaaz12.github.io/rag-to-the-future/)
 
-## Run the website
+## Choose a starting point
 
-From the repository root:
+| Part | Lessons | What you’ll build |
+| --- | --- | --- |
+| [I · Out of Time](https://shahbaaz12.github.io/rag-to-the-future/part-one.html) | 1–8 | A chat app that can carry a conversation forward and call a Python function. |
+| [II · The Future Workshop](https://shahbaaz12.github.io/rag-to-the-future/part-two.html) | 9–16 | LangGraph workflows that run steps in order, branch, retry, and pause for a person to approve a refund. |
+| [III · The Last Departure](https://shahbaaz12.github.io/rag-to-the-future/part-three.html) | 17–21 | Retrieval-augmented generation (RAG) with Chroma. Search a PDF of fables, follow up on an answer, and combine keyword and vector search over product guides. |
 
-```powershell
+You can read the lessons and try the browser demos without an account or API key. To follow the code, open the notebook linked from the lesson and run its cells in order. Each code snippet has an explanation directly below it.
+
+## Run the notebooks
+
+From the repository root, use [uv](https://docs.astral.sh/uv/) to set up the Python 3.12 environment and start JupyterLab.
+
+```sh
+cd code
+uv sync
+uv run jupyter lab
+```
+
+In JupyterLab, open the notebook in its part folder so relative paths resolve to the sample files in [code/doc](code/doc/). For exercises that call a hosted model, put the keys requested by that notebook in `code/.env`. For example, the conversational RAG notebook uses `OPENAI_API_KEY` for embeddings and `GROQ_API_KEY` for answers.
+
+## Preview the website locally
+
+From the repository root, run:
+
+```sh
 python scripts/serve_site.py
 ```
 
-Open <http://127.0.0.1:8765/>. To use another port, add `--port 8000`.
+Open [the local course](http://127.0.0.1:8765/). The preview server serves both the pages and their notebook and document links. To choose another port, add `--port 8000`.
 
-The server serves `site/` at the original URLs, so bookmarks such as
-`/lesson-21.html` still work. It also serves notebook and document links under
-`/code/`. `/site/` URLs work as well. Directory listings and hidden files are
-not served. Keep this server command when previewing the site so source links
-continue to work.
+## Edit a lesson
 
-## Update lesson pages
+The [lesson drafts](code/Docs/Lessons/) and corresponding [notebooks](code/) are the sources for the published lessons. The generated pages, styles, and interactive demos live in [site](site/). After editing a draft or notebook, run these commands from `code/`:
 
-Edit the drafts in `code/Docs/Lessons/` and their associated notebooks. Preserve
-the exact source code and comments displayed in the lessons. From `code/`, run:
-
-```powershell
+```sh
 uv run python ../scripts/render_lesson_snippets.py
 uv run python ../scripts/temporal_design.py
 uv run python ../scripts/validate_lessons.py
 uv run python ../scripts/validate_site.py
 ```
 
-The generators read and write pages in `site/`. For appearance changes, edit the
-stylesheets there; the shared design generator refreshes versioned asset links.
+Commit the regenerated pages alongside their sources. Pushing to `main` publishes the course through the [GitHub Pages workflow](.github/workflows/pages.yml).
